@@ -18,6 +18,10 @@ Another important takeaway from this course was understanding how machine learni
 
 Overall, this course strengthened my understanding of AI and machine learning and provided me with a practical foundation that I can build upon in my future academic and professional journey.
 
+# **Skills Developed**
+
+Throughout this course, I developed several technical and analytical skills that improved my understanding of Artificial Intelligence and Machine Learning. I gained practical experience in Python programming, data cleaning, data preprocessing, exploratory data analysis, and data visualization. I learned how to work with different datasets, identify meaningful patterns, select appropriate machine learning algorithms, and build models for classification and prediction tasks. I also developed an understanding of Support Vector Machines, Decision Trees, Dimensionality Reduction, Artificial Neural Networks, and Natural Language Processing. In addition, I improved my ability to train machine learning models, evaluate their performance, interpret results, and troubleshoot programming errors using Python and Google Colab. Working on these assignments also strengthened my critical thinking, problem-solving, analytical reasoning, and independent learning abilities. These skills have helped me become more confident in understanding technical challenges and applying machine learning concepts to practical business and technology problems.
+
 # **AI Statement**
 
 Generative AI tools were used as additional learning resources throughout the completion of these projects. I used AI assistance to better understand machine learning concepts, clarify technical terminology, review unfamiliar Python code, and troubleshoot programming errors encountered during implementation.
